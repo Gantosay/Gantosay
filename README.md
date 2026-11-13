@@ -59,3 +59,4 @@ My automated and manual exploitation walkthroughs are categorized in my reposito
 - TryHackMe: https://tryhackme.com/p/Gantosay
 - HackTheBox: https://app.hackthebox.com/public/users/149336
 - BUUCTF: https://ctf2.dasctf.com/u/90e55335-7753-4a16-a5ba-c8fb54fed7fc
+- CyLab Security Academy: https://learn.cylabacademy.org/users/Gantosay
