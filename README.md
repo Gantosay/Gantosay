@@ -1,49 +1,10 @@
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
+# Hi there 👋
+# Gantosay 
 
-<p align="center">
-  <a href="https://ringzer0ctf.com/profile/36961/Gantosay"><img src="https://shields.io" /></a>
-  <a href="https://www.root-me.org/Gantosay"><img src="https://shields.io" /></a>
-  <a href="https://tryhackme.com/p/Gantosay"><img src="https://shields.io" /></a>
-  <a href="https://app.hackthebox.com/public/users/149336"><img src="https://shields.io" /></a>
-  <a href="https://ctf2.dasctf.com/u/90e55335-7753-4a16-a5ba-c8fb54fed7fc"><img src="https://shields.io" /></a>
-  <a href="https://learn.cylabacademy.org/users/Gantosay"><img src="https://shields.io" /></a>
-</p>
+Security researcher focused on binary exploitation and reverse engineering.
 
-<p align="center">
-  <img src="https://shields.io" />
-  <img src="https://komarev.com" />
-  <img src="https://shields.io" />
-</p>
-
-<br/>
-
-<div align="center">
-  <img src="https://githubusercontent.com" alt="pacman contribution graph" />
-</div>
-
-## // about me
-
-```c
-struct Hacker {
-    char *handle;
-    char *role;
-    char *certification;
-    int   experience_years;
-    char *architectures[4];
-    char *motto;
-};
-
-struct Hacker gantosay = {
-    .handle           = "Gantosay",
-    .role             = "Security Researcher & Exploit Developer",
-    .certification    = "RingZer0 Certified Elite Hacker (RCEH)",
-    .experience_years = 9, // CTF player since 2016
-    .architectures    = {"x86", "x64", "ARM64", "MIPS"},
-    .motto            = "Bypass mitigations, gain RIP control, pwn the world."
-};
-```
+CTF player since 2016. Working in offensive security / vulnerability research
+for the past 9 years. RingZer0 Certified Elite Hacker (RCEH).
 
 ```assembly
 section .text
@@ -57,60 +18,51 @@ _start:
     call pwn_the_world
 ```
 
-## // core vulnerability & exploitation research
+---
 
-| Domain | Focus Areas & Techniques |
-| :--- | :--- |
-| **Userland Exploitation** | Advanced Heap Feng Shui (Tcache poisoning, House of Lore/Force/Einherjar), `IO_FILE` structures, OGC (One Gadget Constraints), JOP/ROP chain crafting |
-| **Kernel & Hypervisor** | Linux Kernel Pwn (UAF, Race Conditions, SMEP/SMAP/KASLR bypass), VM Escapes, Browser Exploitation (V8 / JavaScriptCore) |
-| **Reverse Engineering** | Custom Packer unpacking, Devirtualization (VM-based obfuscation), Cryptographic implementation analysis, Automated Taint Analysis |
+### 🛡️ Core Vulnerability & Exploitation Research
+Focusing on low-level memory corruption and bypassing modern mitigations across different architectures (**x86/x64, ARM64, MIPS**).
 
-## // the arsenal
+*   **Userland Exploitation:** Advanced Heap Feng Shui (Tcache poisoning, House of Lore/Force/Einherjar), IO_FILE structures, OCG (One Gadget Constraints), and JOP/ROP chain crafting.
+*   **Kernel & Hypervisor:** Linux Kernel Pwn (UAF, Race Conditions, SMEP/SMAP/KASLR bypass), VM Escapes, and Browser Exploitation (V8/JavaScriptCore).
+*   **Reverse Engineering:** Custom Packer unpacking, Devirtualization (VM-based obfuscation), Cryptographic implementation analysis, and Automated Taint Analysis.
 
-<p>
-  <strong>Languages & Scripting</strong><br/>
-  <img src="https://skillicons.dev" />
-  <br/>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+---
 
-<p>
-  <strong>Static, Dynamic & Symbolic Analysis</strong><br/>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+### 🧰 The Arsenal (Low-Level Stack)
 
-## // ctf pipeline & write-ups
+```text
+[Languages]      --> C,C++,  Python, Perl, Javascript, Bash, x86/64 ASM, ARM64 ASM,
+[Debug/Dynamic]  --> GDB + GEF/pwndbg, Objdump, rr (Record and Replay), Frida, QEMU
+[Static/Reversing]--> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
+[Automation]     --> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
+```
 
-* 🚀 **[CTF-Writeups](https://github.com/Gantosay/CTF-Writeups/tree/main)** — Step-by-step walkthroughs and Python exploit scripts focused on Heap Exploitation, Kernel Pwn, and complex Reverse Engineering challenges (BUUCTF, HackTheBox, TryHackMe, PicoCTF, SIGPwny).
-* 🛠️ **[Pwn-Tools-Custom](https://github.com/Gantosay/Pwn-Tools-Custom/tree/main)** — Personal collection of custom exploit templates, GDB scripts, and heap visualizers built for CTF/pwn workflows.
+---
 
-## // github metrics
+### 🏆 CTF Pipeline & Write-ups
+My automated and manual exploitation walkthroughs are categorized in my repositories:
 
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
+*   🚀 **[CTF-Writeups](https://github.com/Gantosay/CTF-Writeups/tree/main):** High-quality walkthroughs focused on Heap Exploitation, Kernel Pwn, and complex Reverse Engineering challenges.
+*   🛠️ **[Pwn-Tools-Custom](https://github.com/Gantosay/Pwn-Tools-Custom/tree/main):** My personal collection of exploit templates, GDB scripts, and heap visualizers.
 
-<div align="center">
-  <img src="https://vercel.app" alt="Activity Graph" />
-</div>
+---
+### 🌐 Connect With Me
 
-<div align="center">
-  <br/>
-  <img src="https://shields.io" />
-</div>
+* 👾 **Discord:** `Gantosay`
+* 
+
+## Profiles
+
+- RingZer0 CTF: https://ringzer0ctf.com/profile/36961/Gantosay
+- Root-Me: https://www.root-me.org/Gantosay 
+- TryHackMe: https://tryhackme.com/p/Gantosay
+- HackTheBox: https://app.hackthebox.com/public/users/149336
+- BUUCTF: https://ctf2.dasctf.com/u/90e55335-7753-4a16-a5ba-c8fb54fed7fc
+- CyLab Security Academy: https://learn.cylabacademy.org/users/Gantosay
+
+
+
 
 <img src="https://vercel.app" width="100%" />
 
