@@ -1,137 +1,116 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050706,50:0B1710,100:07110B&text=GANTOSAY&fontColor=00F58A&fontSize=70&fontAlignY=45&desc=SECURITY%20RESEARCHER%20%7C%20EXPLOIT%20DEVELOPER&descAlignY=67&descSize=15&animation=fadeIn" width="100%" />
+<img src="assets/gantosay-banner.svg" width="100%" alt="Gantosay Banner">
 
-<br/>
+# <span style="color:#00e980">GANTOSAY</span>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F58A)](https://github.com/Gantosay)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=00F58A)](https://github.com/Gantosay?tab=repositories)
+### Security Researcher | Exploit Developer | Reverse Engineer
 
-<br/>
+**Break Things. Find Flaws. Build Better.**
 
-`root@gantosay:~$ whoami`
-
-**Security Researcher • Reverse Engineering • Exploit Development**
-
-*Breaking systems to understand how they work.*
+[![GitHub](https://img.shields.io/badge/GitHub-Gantosay-0D1117?style=for-the-badge&logo=github&logoColor=00e980)](https://github.com/Gantosay)
 
 </div>
 
 ---
 
-## 🟢 01 / ABOUT ME
+## `whoami`
 
-```bash
-┌──[ GANTOSAY@KALI ]
-└─$ cat about.txt
+```assembly
+section .text
+    global _start
 
-> Interested in Cyber Security
-> Exploring low-level systems
-> Reverse Engineering & Binary Analysis
-> Learning through CTF challenges
-> Researching software vulnerabilities
-
-[ STATUS ] Always Learning...
+_start:
+    ; 9+ Years of CTF & Weaponized Exploit Development
+    mov rdi, [target_binary]
+    call bypass_mitigations    ; ASLR/PIE, DEP/NX, Canary, CFG, CET
+    call get_rip_control       ; Stack/Heap/Format-String primitives
+    call pwn_the_world
 ```
 
 ---
 
-## 🟢 02 / TECH ARSENAL
+### 🛡️ Core Vulnerability & Exploitation Research
+Focusing on low-level memory corruption and bypassing modern mitigations across different architectures (**x86/x64, ARM64, MIPS**).
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,bash,linux,docker,git,vim&theme=dark" />
-
-</div>
-
-**Research Interests**
-
-| Domain | Focus |
-|:---|:---|
-| `01` | Reverse Engineering |
-| `02` | Binary Exploitation |
-| `03` | Linux Internals |
-| `04` | Vulnerability Research |
-| `05` | CTF & Security Analysis |
-| `06` | Kernel Internals |
+*   **Userland Exploitation:** Advanced Heap Feng Shui (Tcache poisoning, House of Lore/Force/Einherjar), IO_FILE structures, OCG (One Gadget Constraints), and JOP/ROP chain crafting.
+*   **Kernel & Hypervisor:** Linux Kernel Pwn (UAF, Race Conditions, SMEP/SMAP/KASLR bypass), VM Escapes, and Browser Exploitation (V8/JavaScriptCore).
+*   **Reverse Engineering:** Custom Packer unpacking, Devirtualization (VM-based obfuscation), Cryptographic implementation analysis, and Automated Taint Analysis.
 
 ---
 
-## 🟢 03 / RESEARCH & PROJECTS
+## `expertise`
+
+- 🔐 Security Research
+- 💥 Exploit Development
+- 🔬 Reverse Engineering
+- 🐧 Linux Internals
+- 🏴 CTF & Binary Exploitation
+- ⚙️ Kernel & OS Internals
+
+## `tech stack`
 
 <div align="center">
 
-[![Repositories](https://github-readme-stats.vercel.app/api/pin/?username=Gantosay&repo=Gantosay&theme=dark&hide_border=true&bg_color=0D1117&title_color=00F58A&icon_color=00F58A)](https://github.com/Gantosay?tab=repositories)
+[![Skills](https://skillicons.dev/icons?i=c,cpp,python,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
+## `featured projects`
+
+Explore my repositories and research:
+
+[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-101512?style=for-the-badge&logo=github&logoColor=00e980)](https://github.com/Gantosay?tab=repositories)
+
+## `github statistics`
+
 <div align="center">
 
-[![Explore](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00C875?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/Gantosay?tab=repositories)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gantosay&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E980&icon_color=00E980&text_color=C9D1D9" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gantosay&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E980&text_color=C9D1D9" />
+
+</div>
+
+
+
+
+### 🏆 CTF Pipeline & Write-ups
+My automated and manual exploitation walkthroughs are categorized in my repositories:
+
+*   🚀 **[CTF-Writeups](https://github.com/Gantosay/CTF-Writeups/tree/main):** High-quality walkthroughs focused on Heap Exploitation, Kernel Pwn, and complex Reverse Engineering challenges.
+*   🛠️ **[Pwn-Tools-Custom](https://github.com/Gantosay/Pwn-Tools-Custom/tree/main):** My personal collection of exploit templates, GDB scripts, and heap visualizers.
+
+---
+
+## Profiles
+
+- RingZer0 CTF: https://ringzer0ctf.com/profile/36961/Gantosay
+- Root-Me: https://www.root-me.org/Gantosay 
+- TryHackMe: https://tryhackme.com/p/Gantosay
+- HackTheBox: https://app.hackthebox.com/public/users/149336
+- BUUCTF: https://ctf2.dasctf.com/u/90e55335-7753-4a16-a5ba-c8fb54fed7fc
+- CyLab Security Academy: https://learn.cylabacademy.org/users/Gantosay
+
+
+## `connect`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Gantosay-0D1117?style=for-the-badge&logo=github&logoColor=00E980)](https://github.com/Gantosay)
 
 </div>
 
 ---
 
-## 🟢 04 / GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gantosay&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F58A&icon_color=00F58A&text_color=C9D1D9&ring_color=00F58A" />
+`01000111 01000001 01001110 01010100 01001111 01010011 01000001 01011001`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gantosay&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F58A&text_color=C9D1D9" />
+<sub>Built with curiosity, patience, and a terminal.</sub>
 
 </div>
 
----
-
-## 🟢 05 / CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gantosay&bg_color=0D1117&color=C9D1D9&line=00F58A&point=00F58A&area=true&area_color=003D25&hide_border=true&custom_title=GANTOSAY%20%2F%20ACTIVITY%20GRAPH" width="100%" />
-
-</div>
-
----
-
-## 🟢 06 / CURRENT MISSION
-
-```text
-[+] Study low-level systems
-[+] Understand software internals
-[+] Explore security vulnerabilities
-[+] Improve reverse engineering skills
-[+] Build useful security tools
-
-[ STATUS ] RESEARCH IN PROGRESS...
-```
-
----
-
-## 🟢 07 / CONNECT
-
-<div align="center">
-
-<a href="https://github.com/Gantosay">
-<img src="https://img.shields.io/badge/GITHUB-GANTOSAY-0D1117?style=for-the-badge&logo=github&logoColor=00F58A" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Gantosay&style=flat-square&color=00C875&label=PROFILE+VISITORS" />
-
-<br/><br/>
-
-<sub>「 Curiosity is the beginning of every exploit. 」</sub>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050706,100:00A85A&height=3&section=footer" width="100%" />
-
-<sub>GANTOSAY © 2026 • BUILT WITH PASSION FOR CYBERSECURITY</sub>
-
-</div>
 
 
