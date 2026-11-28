@@ -74,44 +74,15 @@ Explore my repositories and research:
 </div>
 ---
 
-## 🧰 TECH ARSENAL
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,perl,js,bash&theme=dark" />
-</p>
+### 🧰 The Arsenal (Low-Level Stack)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,git,vim&theme=dark" />
-</p>
-
-### DEBUGGING & DYNAMIC ANALYSIS
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,python&theme=dark" />
-  <img src="https://raw.githubusercontent.com/frida/frida/main/frida.png" height="48" />
-  <img src="https://www.qemu.org/assets/logos/qemu_128x128.png" height="48" />
-</p>
-
-### STATIC ANALYSIS & REVERSE ENGINEERING
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Features/Base/src/main/resources/images/Ghidra.png" height="48" />
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" />
-</p>
-
-### EXPLOITATION & AUTOMATION
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
-</p>
-
-<p align="center">
-  <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub><br/>
-  <code>LOW LEVEL • REVERSE ENGINEERING • SECURITY RESEARCH</code><br/>
-  <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
-</p>
-
-
+```text
+[Languages]      --> C,C++,  Python, Perl, Javascript, Bash, x86/64 ASM, ARM64 ASM,
+[Debug/Dynamic]  --> GDB + GEF/pwndbg, Objdump, rr (Record and Replay), Frida, QEMU
+[Static/Reversing]--> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
+[Automation]     --> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
+```
 
 
 
