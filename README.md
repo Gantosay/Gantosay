@@ -53,13 +53,11 @@ Focusing on low-level memory corruption and bypassing modern mitigations across 
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,python,perl,javascript,Assembly,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=c,cpp,python,perl,javascript,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
-## `featured projects`
 
-Explore my repositories and research:
 
 [![Repositories](https://img.shields.io/badge/Explore-My_Repositories-101512?style=for-the-badge&logo=github&logoColor=00e980)](https://github.com/Gantosay?tab=repositories)
 
