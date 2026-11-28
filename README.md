@@ -57,7 +57,10 @@ Focusing on low-level memory corruption and bypassing modern mitigations across 
 
 </div>
 
+---
+## `featured projects`
 
+Explore my repositories and research:
 
 [![Repositories](https://img.shields.io/badge/Explore-My_Repositories-101512?style=for-the-badge&logo=github&logoColor=00e980)](https://github.com/Gantosay?tab=repositories)
 
