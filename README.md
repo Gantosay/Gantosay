@@ -53,7 +53,7 @@ Focusing on low-level memory corruption and bypassing modern mitigations across 
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,python,perl,javascript,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=c,cpp,python,perl,javascript,nodejs,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
