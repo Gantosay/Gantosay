@@ -1,7 +1,4 @@
-<p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</p>
-## Hi there 👋
+# Hi there 👋
 # Gantosay 
 
 Security researcher focused on binary exploitation and reverse engineering.
