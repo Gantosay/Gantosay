@@ -72,58 +72,49 @@ Explore my repositories and research:
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gantosay&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E980&text_color=C9D1D9" />
 
 </div>
+---
 
-## <span style="color:#39ff14">🧰 TECH ARSENAL</span>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LOW--LEVEL%20DEVELOPMENT-0b0f0b?style=for-the-badge&labelColor=0b0f0b&color=39ff14" />
-  <img src="https://img.shields.io/badge/REVERSE%20ENGINEERING-0b0f0b?style=for-the-badge&labelColor=0b0f0b&color=39ff14" />
-</p>
-
-### `01` — LANGUAGES
+## 🧰 TECH ARSENAL
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,perl,js,bash&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/x86%2Fx64-111111?style=for-the-badge&logo=assemblyscript&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/ARM64-111111?style=for-the-badge&logo=arm&logoColor=39ff14" />
+  <img src="https://skillicons.dev/icons?i=linux,git,vim&theme=dark" />
 </p>
 
-### `02` — DEBUGGING & DYNAMIC ANALYSIS
+### DEBUGGING & DYNAMIC ANALYSIS
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GDB-111111?style=for-the-badge&logo=gnu&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/GEF-111111?style=for-the-badge&logo=gnu&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/pwndbg-111111?style=for-the-badge&logo=linux&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Objdump-111111?style=for-the-badge&logo=gnu&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/rr-111111?style=for-the-badge&logo=linux&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Frida-111111?style=for-the-badge&logo=frida&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/QEMU-111111?style=for-the-badge&logo=qemu&logoColor=39ff14" />
+  <img src="https://skillicons.dev/icons?i=linux,python&theme=dark" />
+  <img src="https://raw.githubusercontent.com/frida/frida/main/frida.png" height="48" />
+  <img src="https://www.qemu.org/assets/logos/qemu_128x128.png" height="48" />
 </p>
 
-### `03` — STATIC ANALYSIS & REVERSE ENGINEERING
+### STATIC ANALYSIS & REVERSE ENGINEERING
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IDA%20Pro-111111?style=for-the-badge&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Ghidra-111111?style=for-the-badge&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Rizin-111111?style=for-the-badge&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Binary%20Ninja-111111?style=for-the-badge&logoColor=39ff14" />
+  <img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Features/Base/src/main/resources/images/Ghidra.png" height="48" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" />
 </p>
 
-### `04` — EXPLOITATION & AUTOMATION
+### EXPLOITATION & AUTOMATION
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pwntools-111111?style=for-the-badge&logo=python&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Angr-111111?style=for-the-badge&logo=python&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Triton-111111?style=for-the-badge&logoColor=39ff14" />
-  <img src="https://img.shields.io/badge/Z3%20Theorem%20Prover-111111?style=for-the-badge&logoColor=39ff14" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
 </p>
 
 <p align="center">
-  <sub><code>● SYSTEM READY</code> &nbsp; <code>● TOOLCHAIN LOADED</code></sub>
+  <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub><br/>
+  <code>LOW LEVEL • REVERSE ENGINEERING • SECURITY RESEARCH</code><br/>
+  <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 </p>
+
+
+
+
+
 
 ---
 
