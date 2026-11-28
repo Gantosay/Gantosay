@@ -59,13 +59,7 @@ Explore my repositories and research:
 
 </div>
 
-## `contribution graph`
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gantosay&bg_color=0D1117&color=C9D1D9&line=00E980&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
 
 ## `connect`
 
