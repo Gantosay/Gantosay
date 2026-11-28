@@ -112,7 +112,7 @@ My automated and manual exploitation walkthroughs are categorized in my reposito
 ## `connect`
 
 <p align="left">
-  <a href="https://discord.com/users/gantosay">
+  <a href="https://discord.com/users/1452573605128044564">
     <img src="https://skillicons.dev/icons?i=discord&theme=dark" width="42" alt="Discord"/>
   </a>
   <code>gantosay</code>
