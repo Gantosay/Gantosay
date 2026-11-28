@@ -53,7 +53,7 @@ Focusing on low-level memory corruption and bypassing modern mitigations across 
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,python,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=c,cpp,python,perl,javascript,Assembly,linux,bash,docker,git,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -78,7 +78,6 @@ Explore my repositories and research:
 ### 🧰 The Arsenal (Low-Level Stack)
 
 ```text
-[Languages]      --> C,C++,  Python, Perl, Javascript, Bash, x86/64 ASM, ARM64 ASM,
 [Debug/Dynamic]  --> GDB + GEF/pwndbg, Objdump, rr (Record and Replay), Frida, QEMU
 [Static/Reversing]--> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
 [Automation]     --> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
