@@ -73,14 +73,57 @@ Explore my repositories and research:
 
 </div>
 
-### 🧰 The Arsenal (Low-Level Stack)
+## <span style="color:#39ff14">🧰 TECH ARSENAL</span>
 
-```text
-[Languages]      --> C,C++,  Python, Perl, Javascript, Bash, x86/64 ASM, ARM64 ASM,
-[Debug/Dynamic]  --> GDB + GEF/pwndbg, Objdump, rr (Record and Replay), Frida, QEMU
-[Static/Reversing]--> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
-[Automation]     --> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/LOW--LEVEL%20DEVELOPMENT-0b0f0b?style=for-the-badge&labelColor=0b0f0b&color=39ff14" />
+  <img src="https://img.shields.io/badge/REVERSE%20ENGINEERING-0b0f0b?style=for-the-badge&labelColor=0b0f0b&color=39ff14" />
+</p>
+
+### `01` — LANGUAGES
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,perl,js,bash&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/x86%2Fx64-111111?style=for-the-badge&logo=assemblyscript&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/ARM64-111111?style=for-the-badge&logo=arm&logoColor=39ff14" />
+</p>
+
+### `02` — DEBUGGING & DYNAMIC ANALYSIS
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GDB-111111?style=for-the-badge&logo=gnu&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/GEF-111111?style=for-the-badge&logo=gnu&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/pwndbg-111111?style=for-the-badge&logo=linux&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Objdump-111111?style=for-the-badge&logo=gnu&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/rr-111111?style=for-the-badge&logo=linux&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Frida-111111?style=for-the-badge&logo=frida&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/QEMU-111111?style=for-the-badge&logo=qemu&logoColor=39ff14" />
+</p>
+
+### `03` — STATIC ANALYSIS & REVERSE ENGINEERING
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IDA%20Pro-111111?style=for-the-badge&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Ghidra-111111?style=for-the-badge&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Rizin-111111?style=for-the-badge&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Binary%20Ninja-111111?style=for-the-badge&logoColor=39ff14" />
+</p>
+
+### `04` — EXPLOITATION & AUTOMATION
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pwntools-111111?style=for-the-badge&logo=python&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Angr-111111?style=for-the-badge&logo=python&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Triton-111111?style=for-the-badge&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Z3%20Theorem%20Prover-111111?style=for-the-badge&logoColor=39ff14" />
+</p>
+
+<p align="center">
+  <sub><code>● SYSTEM READY</code> &nbsp; <code>● TOOLCHAIN LOADED</code></sub>
+</p>
 
 ---
 
