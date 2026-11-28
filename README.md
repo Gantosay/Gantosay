@@ -76,12 +76,21 @@ Explore my repositories and research:
 
 
 
-### 🧰 The Arsenal (Low-Level Stack)
+
+### 🧰 The Arsenal (Low-Level & Security Stack)
 
 ```text
-[Debug/Dynamic]  --> GDB + GEF/pwndbg, Objdump, rr (Record and Replay), Frida, QEMU
-[Static/Reversing]--> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
-[Automation]     --> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
+[Debug/Dynamic]          --> GDB + GEF/pwndbg, Objdump, rr (Record & Replay), Frida, QEMU
+
+[Static/Reversing]       --> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
+
+[Exploitation/Automation]--> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
+
+[Cryptography]           --> OpenSSL, CyberChef, Hashcat, John the Ripper, PyCryptodome, SageMath
+
+[Crypto Concepts]        --> AES, RSA, ECC (Elliptic Curve Cryptography), Hash Functions
+
+[Web Security]           --> Burp Suite, OWASP ZAP, Nmap, FFUF, SQLmap, Nuclei, Gobuster
 ```
 
 
