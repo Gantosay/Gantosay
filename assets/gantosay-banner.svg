@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#050706"/>
+    <stop offset="1" stop-color="#111713"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#1b3326" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#26372d"/>
+<g fill="#00e980" font-family="monospace" font-size="13" opacity=".65">
+  <text x="45" y="45">[ SYSTEM ONLINE ]</text>
+  <text x="45" y="75">root@gantosay:~# whoami</text>
+  <text x="45" y="96">security_researcher</text>
+  <text x="930" y="45">0x47414E544F534159</text>
+  <text x="930" y="265">[ END OF TRANSMISSION ]</text>
+</g>
+<g stroke="#00e980" fill="none" opacity=".35">
+  <path d="M40 130H180L210 160H290M910 120H1050L1080 150H1160"/>
+  <circle cx="1050" cy="155" r="85"/>
+  <circle cx="1050" cy="155" r="60"/>
+</g>
+<text x="600" y="130" text-anchor="middle" fill="#f3f5f4" font-family="Arial,sans-serif" font-size="68" font-weight="bold" letter-spacing="5">GANTO<tspan fill="#00e980">SAY</tspan></text>
+<text x="600" y="177" text-anchor="middle" fill="#c5cec8" font-family="Arial,sans-serif" font-size="20">SECURITY RESEARCHER  |  EXPLOIT DEVELOPER  |  REVERSE ENGINEER</text>
+<text x="600" y="220" text-anchor="middle" fill="#00e980" font-family="monospace" font-size="18">Break Things. Find Flaws. Build Better.</text>
+</svg>
