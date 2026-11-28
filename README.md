@@ -73,7 +73,7 @@ Explore my repositories and research:
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gantosay&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E980&text_color=C9D1D9" />
 
 </div>
----
+
 
 
 ### 🧰 The Arsenal (Low-Level Stack)
@@ -111,11 +111,12 @@ My automated and manual exploitation walkthroughs are categorized in my reposito
 
 ## `connect`
 
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Gantosay-0D1117?style=for-the-badge&logo=github&logoColor=00E980)](https://github.com/Gantosay)
-
-</div>
+<p align="left">
+  <a href="https://discord.com/users/gantosay">
+    <img src="https://skillicons.dev/icons?i=discord&theme=dark" width="42" alt="Discord"/>
+  </a>
+  <code>gantosay</code>
+</p>
 
 ---
 
