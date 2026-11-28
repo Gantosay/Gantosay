@@ -73,6 +73,16 @@ Explore my repositories and research:
 
 </div>
 
+### 🧰 The Arsenal (Low-Level Stack)
+
+```text
+[Languages]      --> C,C++,  Python, Perl, Javascript, Bash, x86/64 ASM, ARM64 ASM,
+[Debug/Dynamic]  --> GDB + GEF/pwndbg, Objdump, rr (Record and Replay), Frida, QEMU
+[Static/Reversing]--> IDA Pro, Ghidra (Custom Scripts & Extensions), Rizin, Binary Ninja
+[Automation]     --> Pwntools, Angr (Symbolic Execution), Triton, Z3 Theorem Prover
+```
+
+---
 
 
 
